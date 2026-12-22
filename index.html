@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Puente HA</title>
+<style>body{margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#111;color:#eee;font:32px sans-serif}</style>
+</head>
+<body><div id="s">Comprobando servicio…</div>
+<script>
+fetch('http://127.0.0.1:8091/estado').then(function(r){return r.json()}).then(function(j){
+  document.getElementById('s').textContent='Servicio activo · Prime: '+(j.prime||'no encontrado');
+}).catch(function(){document.getElementById('s').textContent='Servicio parado'});
+</script>
+</body>
+</html>

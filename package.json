@@ -1,0 +1,11 @@
+{
+  "name": "tizenbrew-ha",
+  "version": "1.0.0",
+  "description": "Puente local entre Home Assistant y la TV: abre títulos de Prime Video",
+  "packageType": "app",
+  "appName": "Puente HA",
+  "appPath": "index.html",
+  "serviceFile": "service.js",
+  "keys": [],
+  "license": "MIT"
+}
